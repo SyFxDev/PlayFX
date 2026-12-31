@@ -1,20 +1,20 @@
-<h1 align="center">SyFx Player</h1>
+<h1 align="center">PlayFX</h1>
 <p align="center"><strong>Play local videos and music. Browse photos in the same library.<br>Pick your next video without leaving fullscreen.</strong></p>
-<p align="center"><a href="https://github.com/JohnSmithyyyy/syfx-player-releases/releases/latest/download/SyFx-Player.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/syfx-player-releases/releases/latest/download/Install-SyFx-Player.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/syfx-player-releases/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/syfx-player.mp4">21-second preview (MP4)</a></p>
+<p align="center"><a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/playfx.mp4">21-second preview (MP4)</a></p>
 
-<p align="center"><img src="media/syfx-player.gif" width="800" alt="A video opens in fullscreen, the playlist appears at the left edge, and a camera photo becomes a transparent PNG."></p>
+<p align="center"><img src="media/playfx.gif" width="800" alt="A video opens in fullscreen, the playlist appears at the left edge, and a camera photo becomes a transparent PNG."></p>
 
 ## Install on Windows
 
 You'll need **64-bit Windows 10 or 11**. The build is unsigned, so Windows may show an unknown publisher warning.
 
-1. **Download both files.** Save [SyFx-Player.exe](https://github.com/JohnSmithyyyy/syfx-player-releases/releases/latest/download/SyFx-Player.exe) and [Install-SyFx-Player.bat](https://github.com/JohnSmithyyyy/syfx-player-releases/releases/latest/download/Install-SyFx-Player.bat) from the same release in one folder. Keep their original names.
-2. **Close SyFx Player and run the BAT.** It checks the EXE and adds a Start menu shortcut for your Windows account. If FFmpeg and FFprobe are missing, it offers to download them for playback.
+1. **Download both files.** Save [PlayFX.exe](https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/PlayFX.exe) and [Install-PlayFX.bat](https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/Install-PlayFX.bat) from the same release in one folder. Keep their original names.
+2. **Close PlayFX and run the BAT.** It checks the EXE and adds a Start menu shortcut for your Windows account. If FFmpeg and FFprobe are missing, it offers to download them for playback.
 3. **Drop a file or folder into the player.** You can also press **Ctrl + O** to choose files from different drives. The originals stay where they are.
 
 Already have FFmpeg and FFprobe on your PATH? You can run the EXE directly from a writable folder.
 
-## Inside SyFx Player
+## Inside PlayFX
 
 | Video · Resume playback | Fullscreen · Left-edge playlist |
 | --- | --- |
@@ -37,28 +37,28 @@ Double-click a video to enter or leave fullscreen. Move the mouse to show the co
 
 Background removal works best with solid colors. It saves a separate PNG beside the original. Window transparency only changes how the player looks.
 
-*Select any screenshot to enlarge it. These v0.2.7 examples use fictional track names and AI-generated sample images. The blurred scene behind the transparent window is a sample backdrop.*
+*Select any screenshot to enlarge it. These v0.2.8 examples use fictional track names and AI-generated sample images. The blurred scene behind the transparent window is a sample backdrop.*
 
 ## Get updates
 
-SyFx Player checks GitHub when it starts and about every six hours while open. You can also select **Check updates** at the bottom of the left sidebar. Choose **Later** to keep watching or **Install update** to download the new version. Once the update finishes, close and reopen the player.
+PlayFX checks GitHub when it starts and about every six hours while open. You can also select **Check updates** at the bottom of the left sidebar. Choose **Later** to keep watching or **Install update** to download the new version. Once the update finishes, close and reopen the player.
 
-Coming from **v0.2.6 or earlier**? Install the [latest release](https://github.com/JohnSmithyyyy/syfx-player-releases/releases/latest) manually once to switch to the new update channel.
+Coming from **SyFx Player v0.2.7 or earlier**? Install the [latest release](https://github.com/JohnSmithyyyy/PlayFX/releases/latest) manually once. PlayFX reads your existing recent files, settings and playback positions on this PC.
 
 ## PC usage
 
-| Measurement | SyFx Player v0.2.7 |
+| Measurement | PlayFX v0.2.8 |
 | --- | --- |
 | Windows download | 10.5 MiB EXE, plus a small BAT file |
 | Media tools, if needed | 109 MiB separate download |
-| CPU during playback | 3.3% across 16 logical processors |
-| Memory during playback | 369 MiB combined working set |
-| GPU during playback | 1.5% on the Windows 3D engine |
+| CPU during playback | 3.1% across 16 logical processors |
+| Memory during playback | 368 MiB combined working set |
+| GPU during playback | 1.6% on the Windows 3D engine |
 
-I tested the public build on **Windows 11 with a Ryzen 7 5700X, GeForce RTX 5060 and 32 GB of RAM**. The figures are time-weighted averages from 20 samples over 25 seconds after warm-up. They include the player and both FFmpeg processes.
+I tested the public build on **Windows 11 with a Ryzen 7 5700X, GeForce RTX 5060 and 32 GB of RAM**. The figures are time-weighted averages from 20 samples over 23 seconds after warm-up. They include the player and both FFmpeg processes.
 
 The test used a moving 1080p H.264 pattern with silent AAC audio in a window. Video output currently tops out at **960 × 540 at 30 fps**, including in fullscreen. Usage varies with the file, window size and hardware.
 
 ---
 
-<p align="center">SyFx Player &nbsp; · &nbsp; Powered by SyFx</p>
+<p align="center">PlayFX &nbsp; · &nbsp; Windows x64</p>
