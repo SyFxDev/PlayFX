@@ -1,4 +1,4 @@
-<h1 align="center">PlayFX</h1>
+<h1 align="center"><img src="media/playfx-header.png" width="420" alt="PlayFX"></h1>
 <p align="center"><strong>Play local videos and music. Browse photos in the same library.<br>Pick your next video without leaving fullscreen.</strong></p>
 <p align="center"><a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/playfx.mp4">21-second preview (MP4)</a></p>
 
@@ -37,7 +37,7 @@ Double-click a video to enter or leave fullscreen. Move the mouse to show the co
 
 Background removal works best with solid colors. It saves a separate PNG beside the original. Window transparency only changes how the player looks.
 
-*Select any screenshot to enlarge it. These v0.2.8 examples use fictional track names and AI-generated sample images. The blurred scene behind the transparent window is a sample backdrop.*
+*Select any screenshot to enlarge it. These v0.2.9 examples use fictional track names and AI-generated sample images. The blurred scene behind the transparent window is a sample backdrop.*
 
 ## Get updates
 
@@ -55,7 +55,7 @@ Coming from **SyFx Player v0.2.7 or earlier**? Install the [latest release](http
 | Memory during playback | 368 MiB combined working set |
 | GPU during playback | 1.6% on the Windows 3D engine |
 
-I tested the public build on **Windows 11 with a Ryzen 7 5700X, GeForce RTX 5060 and 32 GB of RAM**. The figures are time-weighted averages from 20 samples over 23 seconds after warm-up. They include the player and both FFmpeg processes.
+I tested the v0.2.8 public build on **Windows 11 with a Ryzen 7 5700X, GeForce RTX 5060 and 32 GB of RAM**. The figures are time-weighted averages from 20 samples over 23 seconds after warm-up. They include the player and both FFmpeg processes.
 
 The test used a moving 1080p H.264 pattern with silent AAC audio in a window. Video output currently tops out at **960 × 540 at 30 fps**, including in fullscreen. Usage varies with the file, window size and hardware.
 
