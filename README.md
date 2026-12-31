@@ -1,6 +1,6 @@
 <h1 align="center"><img src="media/playfx-header.png" width="420" alt="PlayFX"></h1>
 <p align="center"><strong>Play local videos and music. Browse photos in the same library.<br>Pick your next video without leaving fullscreen.</strong></p>
-<p align="center"><a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/JohnSmithyyyy/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/playfx.mp4">v0.2.9 walkthrough (MP4)</a></p>
+<p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/playfx.mp4">v0.2.9 walkthrough (MP4)</a></p>
 
 <p align="center"><strong>Design preview</strong> · A new midnight blue and silver theme for PlayFX</p>
 <p align="center"><img src="media/playfx.gif" width="860" alt="Four PlayFX design mockups showing the video player, fullscreen playlist, music and background removal."></p>
@@ -10,7 +10,7 @@
 
 You'll need **64-bit Windows 10 or 11**. The build is unsigned, so Windows may show an unknown publisher warning.
 
-1. **Download both files.** Save [PlayFX.exe](https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/PlayFX.exe) and [Install-PlayFX.bat](https://github.com/JohnSmithyyyy/PlayFX/releases/latest/download/Install-PlayFX.bat) from the same release in one folder. Keep their original names.
+1. **Download both files.** Save [PlayFX.exe](https://github.com/SyFxDev/PlayFX/releases/latest/download/PlayFX.exe) and [Install-PlayFX.bat](https://github.com/SyFxDev/PlayFX/releases/latest/download/Install-PlayFX.bat) from the same release in one folder. Keep their original names.
 2. **Close PlayFX and run the BAT.** It checks the EXE and adds a Start menu shortcut for your Windows account. If FFmpeg and FFprobe are missing, it offers to download them for playback.
 3. **Drop a file or folder into the player.** You can also press **Ctrl + O** to choose files from different drives. The originals stay where they are.
 
@@ -47,7 +47,7 @@ Select a mockup to see it at full size. The blue highlights pick out the current
 
 PlayFX checks GitHub when it starts and about every six hours while open. You can also select **Check updates** at the bottom of the left sidebar. Choose **Later** to keep watching or **Install update** to download the new version. Once the update finishes, close and reopen the player.
 
-Coming from **SyFx Player v0.2.7 or earlier**? Install the [latest release](https://github.com/JohnSmithyyyy/PlayFX/releases/latest) manually once. PlayFX reads your existing recent files, settings and playback positions on this PC.
+Coming from **SyFx Player v0.2.7 or earlier**? Install the [latest release](https://github.com/SyFxDev/PlayFX/releases/latest) manually once. PlayFX reads your existing recent files, settings and playback positions on this PC.
 
 ## PC usage
 
