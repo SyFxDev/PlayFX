@@ -1,10 +1,10 @@
 <h1 align="center"><img src="media/playfx-header.png" width="420" alt="PlayFX"></h1>
 <p align="center"><strong>Play local videos and music. Browse photos in the same library.<br>Pick your next video without leaving fullscreen.</strong></p>
-<p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="media/playfx.mp4">v0.2.9 walkthrough (MP4)</a></p>
+<p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://syfx.dev/playfx/#demo">Watch PlayFX</a></p>
 
-<p align="center"><strong>Design preview</strong> · A new midnight blue and silver theme for PlayFX</p>
-<p align="center"><img src="media/playfx.gif" width="860" alt="Four PlayFX design mockups showing the video player, fullscreen playlist, music and background removal."></p>
-<p align="center">The blue theme is a concept. <a href="#playfx-v029-in-action">See the interface in the current download</a>.</p>
+<p align="center"><a href="https://syfx.dev/playfx/#demo"><img src="media/syra-playfx.jpg" width="860" alt="Syra introduces PlayFX beside the fullscreen playlist demo. Watch on syfx.dev."></a></p>
+<p align="center"><strong>Syra shows you PlayFX in 20 seconds</strong><br>Pick a song from fullscreen, then turn a photo into a transparent PNG.</p>
+<p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Widescreen.mp4">Widescreen MP4</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Vertical.mp4">Vertical MP4</a> &nbsp; · &nbsp; <a href="media/PlayFX-Syra.srt">English captions</a></p>
 
 ## Install on Windows
 
@@ -18,6 +18,10 @@ Already have FFmpeg and FFprobe on your PATH? You can run the EXE directly from 
 
 ## Inside the PlayFX redesign
 
+<p align="center"><strong>Design preview</strong> · A new midnight blue and silver theme for PlayFX</p>
+<p align="center"><img src="media/playfx.gif" width="860" alt="Four PlayFX design mockups showing the video player, fullscreen playlist, music and background removal."></p>
+<p align="center">The blue theme is a concept. <a href="#playfx-v029-in-action">See the released interface</a>.</p>
+
 Select a mockup to see it at full size. The blue highlights pick out the current file and playback position. Silver labels keep the controls visible against the dark panels.
 
 | Video player | Fullscreen playlist |
@@ -30,7 +34,7 @@ Select a mockup to see it at full size. The blue highlights pick out the current
 
 ## PlayFX v0.2.9 in action
 
-[Watch the 21-second walkthrough (MP4)](media/playfx.mp4) to see the controls and colors in the released app.
+The demo uses the v0.2.9 interface. Get the latest version from [Releases](https://github.com/SyFxDev/PlayFX/releases/latest).
 
 | Image viewer | Transparent window |
 | --- | --- |
