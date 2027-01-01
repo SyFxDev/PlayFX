@@ -2,6 +2,14 @@
 <p align="center"><strong>Play local videos and music. Browse photos in the same library.<br>Pick your next video without leaving fullscreen.</strong></p>
 <p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://syfx.dev/playfx/#demo">Watch PlayFX</a></p>
 
+## Meet PlayFX with Syra · 18 seconds
+
+<p align="center"><a href="https://syfx.dev/playfx/#demo"><img src="media/syra-playfx.jpg" width="860" alt="Syra introduces PlayFX beside the fullscreen playlist demo. Watch on syfx.dev."></a></p>
+
+[Watch on syfx.dev](https://syfx.dev/playfx/#demo) · [Widescreen MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Vertical.mp4) · [English captions](media/PlayFX-Syra.srt)
+
+Drop in a folder, pick a song from fullscreen and save a photo as a transparent PNG. The intro shows the v0.2.9 interface. The tour below shows v0.2.10.
+
 ## PlayFX v0.2.10 · Blue and silver
 
 The new interface puts the current track, playback position and selected tools in electric blue. Silver controls stay visible over video, and the fullscreen panels soften the picture behind them.
@@ -43,10 +51,6 @@ Select **Remove background**, sample the background and adjust **Tolerance**. Ch
 - **Photos** · Background removal works best with solid colors. It saves a separate PNG beside the original. Window transparency only changes how the player looks.
 
 *The examples use fictional track names and AI-generated sample images.*
-
-<p align="center"><a href="https://syfx.dev/playfx/#demo"><img src="media/syra-playfx.jpg" width="860" alt="Syra introduces PlayFX beside the fullscreen playlist demo. Watch on syfx.dev."></a></p>
-<p align="center"><strong>Meet PlayFX with Syra · Earlier v0.2.9 interface</strong><br>Pick a song from fullscreen, then turn a photo into a transparent PNG.</p>
-<p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Widescreen.mp4">Widescreen MP4</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Vertical.mp4">Vertical MP4</a> &nbsp; · &nbsp; <a href="media/PlayFX-Syra.srt">English captions</a></p>
 
 ## Get updates
 
