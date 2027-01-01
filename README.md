@@ -2,21 +2,37 @@
 <p align="center"><strong>Play local videos and music. Browse photos in the same library.<br>Pick your next video without leaving fullscreen.</strong></p>
 <p align="center"><a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/PlayFX.exe"><strong>Download for Windows (EXE)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest/download/Install-PlayFX.bat"><strong>Installer (BAT)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/PlayFX/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://syfx.dev/playfx/#demo">Watch PlayFX</a></p>
 
-## Meet PlayFX with Syra · 18 seconds
+## PlayFX with Syra
 
-<p align="center"><a href="https://syfx.dev/playfx/#demo"><img src="media/syra-playfx.jpg" width="860" alt="Syra introduces PlayFX beside the fullscreen playlist demo. Watch on syfx.dev."></a></p>
+### Meet PlayFX · 20 seconds
 
-[Watch on syfx.dev](https://syfx.dev/playfx/#demo) · [Widescreen MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Vertical.mp4) · [English captions](media/PlayFX-Syra.srt)
+[![Meet PlayFX with Syra](media/syra-playfx.jpg)](https://syfx.dev/playfx/?intro=meet#demo)
 
-Drop in a folder, pick a song from fullscreen and save a photo as a transparent PNG. The intro shows the v0.2.9 interface. The tour below shows v0.2.10.
+Drop in a folder, start a video and see what else the same player can do.
+
+[Watch Meet PlayFX](https://syfx.dev/playfx/?intro=meet#demo) · [Widescreen MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Syra-Vertical.mp4) · [English captions](media/PlayFX-Syra.srt)
+
+### The fullscreen playlist · 16.8 seconds
+
+[![The fullscreen playlist with Syra](media/syra-playfx-fullscreen.jpg)](https://syfx.dev/playfx/?intro=fullscreen#demo)
+
+Move to the left edge, switch from video to music and bring the picture back.
+
+[Watch The fullscreen playlist](https://syfx.dev/playfx/?intro=fullscreen#demo) · [Widescreen MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Fullscreen-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Fullscreen-Vertical.mp4) · [English captions](media/PlayFX-Fullscreen.srt)
+
+### Cut out a photo · 16.8 seconds
+
+[![Cut out a photo with Syra](media/syra-playfx-cutout.jpg)](https://syfx.dev/playfx/?intro=cutout#demo)
+
+Sample the background, adjust Tolerance and save a transparent PNG beside the original.
+
+[Watch Cut out a photo](https://syfx.dev/playfx/?intro=cutout#demo) · [Widescreen MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Background-Removal-Widescreen.mp4) · [Vertical MP4](https://github.com/SyFxDev/PlayFX/releases/download/v0.2.10/PlayFX-Background-Removal-Vertical.mp4) · [English captions](media/PlayFX-Background-Removal.srt)
 
 ## PlayFX v0.2.10 · Blue and silver
 
 The new interface puts the current track, playback position and selected tools in electric blue. Silver controls stay visible over video, and the fullscreen panels soften the picture behind them.
 
-<p align="center"><a href="media/playfx.mp4"><img src="media/playfx.gif" width="960" alt="PlayFX v0.2.10 playing video and music, opening the fullscreen playlist and removing a photo background."></a></p>
-
-[Watch the 13-second tour as an MP4](media/playfx.mp4) · [View screenshots](#screenshots)
+[View screenshots](#screenshots)
 
 ## Install on Windows
 
